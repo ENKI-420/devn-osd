@@ -1,0 +1,40 @@
+[overlay]
+enabled = true
+opacity = 0.85
+follow_cursor = true
+physics_damping = 0.3
+
+[aura]
+position = "left"
+width = 300
+height = 400
+show_geometry = true
+
+[aiden]
+position = "right"
+width = 300
+height = 400
+show_suggestions = true
+
+[crsm]
+update_frequency = 60  # Hz
+dimensions = ["C", "R", "S", "M", "T", "Ω"]
+
+[scimitar]
+enabled = true
+geometry_aware = true
+
+[privacy]
+capture_passwords = false
+capture_clipboard = true
+capture_screenshots = false
+
+[agents]
+aura_enabled = true
+aiden_enabled = true
+sentinel_enabled = true
+witness_enabled = false
+
+[dnalang]
+compiler_path = "/usr/local/bin/dnac"
+organism_dir = "~/.dna/organisms"

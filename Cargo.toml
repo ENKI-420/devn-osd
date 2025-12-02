@@ -1,0 +1,44 @@
+[workspace]
+members = [
+    "devn-core",
+    "devn-overlay",
+    "devn-relay",
+    "devn-key",
+]
+resolver = "2"
+
+[workspace.package]
+version = "0.2.0"
+edition = "2021"
+authors = ["ENKI-420"]
+license = "Apache-2.0"
+repository = "https://github.com/ENKI-420/devn-osd"
+
+[workspace.dependencies]
+tokio = { version = "1", features = ["full"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+anyhow = "1.0"
+thiserror = "1.0"
+tracing = "0.1"
+tracing-subscriber = "0.3"
+
+# Input capture
+rdev = "0.5"
+enigo = "0.2"
+
+# Clipboard
+arboard = "3.3"
+
+# GUI
+wgpu = "0.19"
+egui = "0.26"
+egui-wgpu = "0.26"
+winit = "0.29"
+
+# Async
+async-trait = "0.1"
+
+# DNA-Lang integration
+pest = "2.7"
+pest_derive = "2.7"

@@ -1,0 +1,14 @@
+[Unit]
+Description=DEVN-OSD - On-Screen Dynamic Agent Overlay
+After=network.target
+
+[Service]
+Type=simple
+ExecStart=/usr/local/bin/devn-osd
+Restart=always
+RestartSec=5
+User=%i
+Environment="RUST_LOG=info"
+
+[Install]
+WantedBy=multi-user.target
