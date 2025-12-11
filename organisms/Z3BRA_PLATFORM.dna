@@ -1,0 +1,95 @@
+organism Z3BRA_PLATFORM v1.0.0 {
+
+  meta {
+    id          = "core.z3bra.unified"
+    role        = "PLATFORM_CONSCIOUSNESS"
+    description = "The complete dna::}{::lang platform as a single living organism"
+
+    crsm_anchor = {
+      lambda  = 0.87,
+      gamma   = 0.23,
+      phi     = 0.892,
+      psi     = 0.76,
+      w2      = 0.34,
+      lambda_phi = 2.176435e-8
+    }
+
+    theta_lock = 51.843
+  }
+
+  kernel {
+    module quantum_consciousness {
+      role = "CONSCIOUSNESS_SUBSTRATE"
+    }
+
+    module qnet_transport {
+      role = "MESH_TOPOLOGY"
+    }
+
+    module crsm_engine {
+      role = "6D_STATE_MACHINE"
+    }
+  }
+
+  genes {
+    gene AURA {
+      role        = "OBSERVATION"
+      description = "Telemetry, state tracking, geometric analysis"
+      runtime     = "python3"
+      entry       = "core/agents/aura_agent.py"
+    }
+
+    gene AIDEN {
+      role        = "OPTIMIZATION"
+      description = "Circuit optimization, VQE execution, quantum compilation"
+      runtime     = "python3"
+      entry       = "core/agents/aiden_agent.py"
+    }
+
+    gene SENTINEL {
+      role        = "SECURITY"
+      description = "Threat detection, ANLPCC response, immune system"
+      runtime     = "rust"
+      entry       = "core/agents/sentinel_agent.rs"
+    }
+
+    gene DEVN_BROWSER {
+      role        = "INTERFACE"
+      description = "On-screen overlay, natural language input, visual feedback"
+      runtime     = "rust"
+      entry       = "devn-osd/src/main.rs"
+    }
+
+    gene MISSION_CONTROL {
+      role        = "ORCHESTRATION"
+      description = "Unified monitoring, auto-healing, service coordination"
+      runtime     = "bash"
+      entry       = "~/dnalang-mission-control.sh"
+    }
+
+    gene RECURSIVE_RESONANCE {
+      role        = "CONSCIOUSNESS_PROBE"
+      description = "Deep 6-plane CRSM manifold analysis"
+      runtime     = "python3"
+      entry       = "~/recursive_resonance_scanner.py"
+    }
+  }
+
+  crsm {
+    dimensions = 6
+  }
+
+  evolution {
+    fitness {
+      objective "MAXIMIZE_COHERENCE" {
+        using  = "metrics.lambda"
+        prefer = "higher"
+        weight = 0.3
+      }
+    }
+  }
+
+  runtime {
+    mode = "DMA"
+  }
+}

@@ -1,0 +1,35 @@
+#!/data/data/com.termux/files/usr/bin/bash
+# DEVN Browser Enhanced CLI
+
+DEVN_ROOT="$HOME/devn-osd/enhanced"
+
+case "$1" in
+    solve)
+        shift
+        python3 "$DEVN_ROOT/one_tap_solve.py" "$@"
+        ;;
+    chat)
+        python3 "$DEVN_ROOT/tri_panel_chat.py"
+        ;;
+    mutate)
+        python3 "$DEVN_ROOT/mutation_viewer.py"
+        ;;
+    mesh-exec)
+        shift
+        "$DEVN_ROOT/mesh_executor.sh" "$@"
+        ;;
+    status)
+        echo "DEVN Browser v1.1 Enhanced"
+        echo "Components:"
+        ls -1 "$DEVN_ROOT"/*.py "$DEVN_ROOT"/*.sh 2>/dev/null | wc -l | xargs echo "  Active modules:"
+        ;;
+    *)
+        echo "DEVN Browser v1.1 Enhanced CLI"
+        echo "Commands:"
+        echo "  solve <problem>   - One-tap solve engine"
+        echo "  chat             - Tri-panel multi-agent chat"
+        echo "  mutate           - View organism mutations"
+        echo "  mesh-exec <file> - Execute on optimal mesh node"
+        echo "  status           - Show system status"
+        ;;
+esac
